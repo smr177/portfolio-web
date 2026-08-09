@@ -143,7 +143,7 @@ function HeroSection() {
       {/* Hero image of Mohammad Anas */}
       <div className={styles.heroImageWrap}>
         <Image
-          src="/portfolio/hero/about-photo.jpeg"
+          src="/portfolio/hero/hero-photo.jpeg"
           alt="Mohammad Anas — Graphic Designer & Visual Artist"
           fill
           sizes="(max-width: 768px) 100vw, 50vw"
@@ -224,7 +224,7 @@ function AboutSection() {
           <div className={styles.aboutImageWrap}>
             <div className={styles.aboutImageFrame}>
               <Image
-                src="/portfolio/hero/hero-photo.jpeg"
+                src="/portfolio/hero/about-photo.jpeg"
                 alt="Mohammad Anas portrait"
                 fill
                 sizes="(max-width: 768px) 100vw, 45vw"
