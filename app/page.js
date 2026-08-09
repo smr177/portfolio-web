@@ -45,7 +45,7 @@ const categories = ['All', 'Branding & Logo', 'Campaigns', 'Posters', 'Carousel'
 
 const projects = [
   {
-    id: 'farshich',
+    id: 'farshieh',
     category: 'Branding & Logo',
     title: 'Farshich — Logo Redesign & Branding',
     subtitle: 'Logo Redesign & Brand Identity',
@@ -65,7 +65,7 @@ const projects = [
     font: 'Catavalo',
   },
   {
-    id: 'stitch',
+    id: 'stich',
     category: 'Campaigns',
     title: 'Stitch — Campaign Design',
     subtitle: 'Brand Campaign & Social Media',
@@ -74,7 +74,7 @@ const projects = [
     coverImage: '/portfolio/stitch/stitch-grid.png',
     images: [
       { src: '/portfolio/stitch/stitch-grid.png', alt: 'Stitch Campaign Visual Grid & Apparel Collection' },
-      { src: '/portfolio/stitch/stitch-intro.png', alt: 'Stitch Campaign Concept & Storytelling' },
+      // { src: '/portfolio/stitch/stitch-intro.png', alt: 'Stitch Campaign Concept & Storytelling' },
     ],
     tags: ['Campaign', 'Brand Identity', 'Social Media', 'Apparel'],
   },
@@ -143,7 +143,7 @@ function HeroSection() {
       {/* Hero image of Mohammad Anas */}
       <div className={styles.heroImageWrap}>
         <Image
-          src="/portfolio/hero/hero-photo.jpeg"
+          src="/portfolio/hero/about-photo.jpeg"
           alt="Mohammad Anas — Graphic Designer & Visual Artist"
           fill
           sizes="(max-width: 768px) 100vw, 50vw"
@@ -191,7 +191,7 @@ function AboutSection() {
         <div className={styles.aboutGrid}>
           {/* Left: Text */}
           <div className={styles.aboutText}>
-            <p className="section-eyebrow">Who Am I?</p>
+            {/* <p className="section-eyebrow">Who Am I?</p> */}
             <h2 className={styles.aboutHeading}>
               WHO <br />
               AM I?
@@ -224,7 +224,7 @@ function AboutSection() {
           <div className={styles.aboutImageWrap}>
             <div className={styles.aboutImageFrame}>
               <Image
-                src="/portfolio/hero/about-photo.jpeg"
+                src="/portfolio/hero/hero-photo.jpeg"
                 alt="Mohammad Anas portrait"
                 fill
                 sizes="(max-width: 768px) 100vw, 45vw"
@@ -570,7 +570,7 @@ function ContactSection() {
               <div className={styles.contactItem}>
                 <Link2 size={18} className={styles.contactIcon} />
                 <a
-                  href="https://www.linkedin.com/in/mohammad-anas"
+                  href="https://www.linkedin.com/in/mohammad-anas-76b25b40a/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactLink}

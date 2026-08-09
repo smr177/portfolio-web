@@ -22,8 +22,8 @@
   justify-content: center;
   gap: 0.03em;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(5rem, 15vw, 14rem);
-  letter-spacing: -0.02em;
+  font-size: clamp(3rem, 11vw, 14rem);
+  letter-spacing: -0.01em;
   pointer-events: none;
   z-index: 1;
   line-height: 1;
@@ -53,9 +53,9 @@
 
 .heroImage {
   object-fit: cover;
-  object-position: center top;
+  object-position: center 35%;
   mix-blend-mode: luminosity;
-  opacity: 0.55;
+  opacity: 0.6;
 }
 
 .heroImageGradient {
@@ -268,7 +268,7 @@
 
 .aboutImage {
   object-fit: cover;
-  object-position: center top;
+  object-position: center 25%;
   filter: grayscale(30%);
   transition: transform 0.6s ease;
 }
@@ -1089,24 +1089,38 @@
     opacity: 0.4;
   }
 
+  .heroBgText span:first-child {
+    padding: 0.04em 0.45em;
+  }
+
+  .heroArrow {
+    display: none;
+  }
+
   .heroTopRow {
     position: relative;
     top: 0;
     left: 0;
     transform: none;
-    padding: 1rem;
+    padding: 0.5rem 1rem;
     margin-top: 5rem;
+    justify-content: center;
+    text-align: center;
   }
 
   .heroBottom {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.5rem;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
     padding-bottom: 2rem;
   }
 
+  .heroBottomLeft,
+  .heroBottomCenter,
   .heroBottomRight {
-    text-align: left;
+    text-align: center;
+    width: 100%;
   }
 
   .projectsGrid {
@@ -1141,16 +1155,42 @@
   .softwareGrid {
     grid-template-columns: 1fr;
   }
+
+  .skillsSubheading {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .pillsGrid {
+    gap: 0.4rem;
+  }
+
+  .pillsGrid :global(.pill) {
+    font-size: 0.65rem;
+    padding: 0.35rem 0.75rem;
+  }
 }
 
 @media (max-width: 480px) {
   .skillsStats {
-    flex-direction: column;
-    gap: 1rem;
+    flex-direction: row;
+    gap: 0.75rem;
+    width: 100%;
   }
 
   .statCard {
-    min-width: 100%;
+    flex: 1;
+    min-width: 0;
+    padding: 1.1rem 0.75rem;
+  }
+
+  .statNumber {
+    font-size: 2.5rem;
+  }
+
+  .statLabel {
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
   }
 
   .swatches {

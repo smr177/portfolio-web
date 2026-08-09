@@ -394,3 +394,16 @@ img {
   .section { padding: 48px 0; }
   .container { padding: 0 1rem; }
 }
+
+/* Hide Next.js Dev Overlay Badges */
+nextjs-portal,
+#next-route-announcer,
+[data-nextjs-toast],
+[data-next-badge],
+div[class*="nextjs-toast"],
+div[class*="nextjs-portal"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
