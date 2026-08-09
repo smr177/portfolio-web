@@ -146,7 +146,7 @@ function HeroSection() {
           src="/portfolio/hero/hero-photo.jpeg"
           alt="Mohammad Anas — Graphic Designer & Visual Artist"
           fill
-          sizes="(max-width: 768px) 100vw, 50vw"
+          sizes="100vw"
           className={styles.heroImage}
           priority
         />
