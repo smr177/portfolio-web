@@ -121,7 +121,7 @@ const projects = [
     coverImage: '/portfolio/packaging/dark-brew-packaging.png',
     images: [
       { src: '/portfolio/packaging/dark-brew-packaging.png', alt: 'Dark Brew Coffee Packaging Mockups & Label Design' },
-      { src: '/portfolio/packaging/packaging-intro.png', alt: 'Packaging Strategy & Brand Identity Concept' },
+      // { src: '/portfolio/packaging/packaging-intro.png', alt: 'Packaging Strategy & Brand Identity Concept' },
     ],
     tags: ['Packaging', 'Coffee Brand', 'Print Design'],
   },
